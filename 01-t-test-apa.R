@@ -40,5 +40,5 @@ cat(sprintf(paste0("A Welch's t-test showed that %s %s between the %s group (M =
 # Tip: also look at a boxplot before you trust the numbers.
 boxplot(y ~ g, xlab = group, ylab = outcome)
 
-# Need all 12 common tests (ANOVA, Mann-Whitney, regression ...) in R and SPSS?
+# Need all 12 common tests (ANOVA, Mann-Whitney, regression ...) in R and SPSS? Free:
 # https://shopifea.gumroad.com/l/thesis-statistics-r-spss-templates?utm_source=github

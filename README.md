@@ -23,7 +23,7 @@ Free 1-page chooser + APA result sentences (PDF): **[Which Statistical Test?](ht
 
 ## Need more tests?
 
-These 3 scripts are a small part of my full set: **[R scripts + SPSS syntax for 12 tests](https://shopifea.gumroad.com/l/thesis-statistics-r-spss-templates?utm_source=github)**
+These 3 scripts are a small part of my full set, which is also free: **[R scripts + SPSS syntax for 12 tests](https://shopifea.gumroad.com/l/thesis-statistics-r-spss-templates?utm_source=github)**
 (paired t-test, ANOVA, repeated measures ANOVA, Mann-Whitney, Wilcoxon, Kruskal-Wallis, Friedman, Fisher, linear and logistic regression), each with the APA sentence written for you.
 
 More: [shopifea.gumroad.com](https://shopifea.gumroad.com/?utm_source=github)

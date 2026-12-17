@@ -37,5 +37,5 @@ if (method == "pearson") {
 # Tip: always look at the scatter plot too.
 plot(a, b, xlab = x, ylab = y)
 
-# Need all 12 common tests (ANOVA, Mann-Whitney, regression ...) in R and SPSS?
+# Need all 12 common tests (ANOVA, Mann-Whitney, regression ...) in R and SPSS? Free:
 # https://shopifea.gumroad.com/l/thesis-statistics-r-spss-templates?utm_source=github

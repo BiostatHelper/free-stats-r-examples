@@ -35,5 +35,5 @@ cat(sprintf("A chi-square test of independence showed %s between %s and %s, \u03
             result, var1, var2, unname(ct$parameter), n,
             f2(ct$statistic), apa_p(ct$p.value), nolz(v)))
 
-# Need all 12 common tests (ANOVA, Mann-Whitney, regression ...) in R and SPSS?
+# Need all 12 common tests (ANOVA, Mann-Whitney, regression ...) in R and SPSS? Free:
 # https://shopifea.gumroad.com/l/thesis-statistics-r-spss-templates?utm_source=github
